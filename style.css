@@ -1,0 +1,32 @@
+/* Custom CSS Enhancements */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+input, button {
+  transition: all 0.2s ease-in-out;
+}
+input:focus {
+  outline: none;
+  box-shadow: 0 0 6px rgba(202, 138, 4, 0.6); /* Yellow glow */
+  border-color: #ca8a04; /* yellow-600 */
+}
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+table {
+  border-collapse: collapse;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+thead tr {
+  background: linear-gradient(90deg, #facc15, #ca8a04); /* yellow-400 → yellow-600 */
+  color: black;
+  font-weight: bold;
+}
+tbody tr:nth-child(even) {
+  background-color: #fefce8; /* light yellow */
+}
+tbody tr:hover {
+  background-color: #fef08a; /* yellow-200 */
+}
